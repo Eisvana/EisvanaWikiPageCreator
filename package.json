@@ -20,7 +20,7 @@
     "@vitejs/plugin-vue": "^6.0.10",
     "@vitest/browser-webdriverio": "^5.0.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "@vue/test-utils": "^2.5.1",
+    "@vue/test-utils": "^2.6.0",
     "@vueuse/core": "^14.4.0",
     "happy-dom": "^21.0.4",
     "oxfmt": "^0.72.0",
